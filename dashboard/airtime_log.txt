@@ -1,0 +1,17 @@
+Response: {"code":104,"message":"invalid phone"}
+URL: https://mobileairtimeng.com/httpapi/?userid=09029849680&pass=4ed4f92ae7d9ea494fe06c&network=15&phone=xx&amt=50&user_ref=AT426378&jsn=json
+URL:https://mobileairtimeng.com/httpapi/?userid=8060986023&pass=0d9c10b5a7eda69862e76&network=15&phone=07033050694&amt=50&user_ref=AT711507&jsn=json
+Response:{"code":105,"message":"invalid access"}
+
+URL:https://mobileairtimeng.com/httpapi/?userid=8060986023&pass=0d9c10b5a7eda69862e76&network=15&phone=09137197150&amt=50&user_ref=AT758557&jsn=json
+Response:{"code":105,"message":"invalid access"}
+
+URL:https://mobileairtimeng.com/httpapi/?userid=8060986023&pass=0d9c10b5a7eda69862e76&network=15&phone=09137197150&amt=50&user_ref=AT669787&jsn=json
+Response:{"code":105,"message":"invalid access"}
+
+URL:https://mobileairtimeng.com/httpapi/?userid=8060986023&pass=0d9c10b5a7eda69862e76&network=15&phone=09137197150&amt=50&user_ref=AT157158&jsn=json
+Response:{"code":105,"message":"invalid access"}
+
+URL:https://mobileairtimeng.com/httpapi/?userid=8060986023&pass=0d9c10b5a7eda69862e76&network=15&phone=09137197150&amt=50&user_ref=AT292456&jsn=json
+Response:{"code":105,"message":"invalid access"}
+
